@@ -1,0 +1,30 @@
+[
+  {
+    "id": "auth-401",
+    "title": "Users receive 401 after login",
+    "category": "access",
+    "keywords": ["401", "login", "token", "auth", "access", "session"],
+    "resolution": "Verify token expiry, identity-provider status, role mappings, and recent auth configuration changes."
+  },
+  {
+    "id": "api-latency",
+    "title": "API latency or timeout incident",
+    "category": "performance",
+    "keywords": ["latency", "timeout", "slow", "p95", "api", "performance"],
+    "resolution": "Check service metrics, dependency latency, recent deployments, queue depth, and error-rate changes."
+  },
+  {
+    "id": "data-sync",
+    "title": "Data sync or processing failure",
+    "category": "workflow",
+    "keywords": ["sync", "processing", "failed", "workflow", "retry", "job"],
+    "resolution": "Inspect failed job IDs, retry state, input validation errors, and downstream dependency availability."
+  },
+  {
+    "id": "certificate-expiry",
+    "title": "Certificate or secure connection issue",
+    "category": "security",
+    "keywords": ["certificate", "tls", "ssl", "openssl", "expired", "secure"],
+    "resolution": "Validate certificate chain, expiry date, trust store, private-key match, and deployment rollout status."
+  }
+]
